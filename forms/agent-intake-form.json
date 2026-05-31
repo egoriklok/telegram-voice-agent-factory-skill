@@ -1,0 +1,75 @@
+{
+  "project": {
+    "bot_name": "Domain Navigator Voice Bot",
+    "target_repo_full_name": "owner/domain-navigator-bot",
+    "source_repo_url": "https://github.com/egoriklok/telegram-voice-cjm-bot",
+    "language": "ru",
+    "domain": "Describe the new content domain here",
+    "primary_user": "Who answers the interview",
+    "core_promise": "What result the user receives after the interview"
+  },
+  "interview": {
+    "modes": ["quick", "full", "expert"],
+    "input_priority": "voice-first",
+    "sections": [
+      "Project",
+      "Audience",
+      "Problem",
+      "Offer",
+      "Journey",
+      "Plan",
+      "Risks"
+    ],
+    "required_outputs": [
+      "temporary project memory",
+      "adaptive next question",
+      "Mini App",
+      "HTML report",
+      "Excel workbook"
+    ]
+  },
+  "omniroute": {
+    "base_url_env": "OMNIROUTE_BASE_URL",
+    "model": "kr/claude-sonnet-4.5",
+    "api_key_secret_name": "OMNIROUTE_API_KEY",
+    "timeout_seconds": 45
+  },
+  "telegram": {
+    "bot_token_secret_name": "TELEGRAM_BOT_TOKEN",
+    "bot_username": "",
+    "botfather_commands_required": true,
+    "voice_transcription": "vosk-small-ru"
+  },
+  "outputs": {
+    "miniapp_public_url": "https://example.com/miniapp/",
+    "html_report": true,
+    "excel_workbook": true,
+    "email_delivery": "save-email-only-until-smtp-ready"
+  },
+  "monetization": {
+    "enabled": true,
+    "telegram_stars_enabled": true,
+    "donation_star_amounts": [10, 25, 50],
+    "paid_cta_name": "Plus review",
+    "paid_cta_goal": "Collect contact and explain the paid review offer",
+    "b2b_report_enabled": true
+  },
+  "vps": {
+    "provider": "any",
+    "host": "vps.example.com",
+    "ssh_user": "deploy",
+    "app_dir": "/opt/domain-navigator-bot",
+    "service_name": "domain-navigator-bot",
+    "domain": "bot.example.com",
+    "os": "Ubuntu 22.04 or 24.04",
+    "https": "nginx+certbot"
+  },
+  "verification": {
+    "run_python_tests": true,
+    "run_miniapp_build": true,
+    "verify_systemd_active": true,
+    "verify_public_https": true,
+    "verify_telegram_start": true,
+    "verify_paid_flow_when_enabled": true
+  }
+}

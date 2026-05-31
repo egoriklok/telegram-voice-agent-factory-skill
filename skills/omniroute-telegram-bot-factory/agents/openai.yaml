@@ -1,0 +1,13 @@
+interface:
+  display_name: "OmniRoute Telegram Bot Factory"
+  short_description: "Build VPS Telegram voice bots"
+  default_prompt: "Use $omniroute-telegram-bot-factory to adapt and deploy a Telegram voice interview bot with OmniRoute, Mini App, HTML, Excel, and optional paid functions."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "github"
+      description: "GitHub repository creation, branch inspection, pull requests, and publishing."
+
+policy:
+  allow_implicit_invocation: true
